@@ -7,6 +7,6 @@
 * [Sequence diagram](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/wiki/Sequence-diagram)
 
 ### Wireframe
-* [Home page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Home%20page.epgz)
-* [Admin page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Admin%20page.epgz)
-* [Booking page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Booking%20page.epgz)
+* [Home page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Home.PNG)
+* [Admin page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Admin%20page.PNG)
+* [Booking page](https://github.com/KavachNetworks/Shwetha_G_P_Hotel_Management_System/blob/master/Booking%20page.PNG)
